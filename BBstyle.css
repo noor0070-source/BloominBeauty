@@ -1,0 +1,50 @@
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    font-size: 36px;
+    font-style: italic;
+    font-family: 'Brush Script MT', cursive;
+    color: hsl(174, 84%, 35%);
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+img {
+    height: 80px;
+    width: 80px;
+    cursor: pointer;
+    image-alignment: center;
+}
+
+body {
+    background-color: hsl(287, 100%, 92%);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    text-align: left;
+    caret-color: hsl(287, 83%, 9%);
+    list-style-type: none;
+    margin: 0;
+    font-size: 16px;
+    padding: 0;
+}
+
+carousel {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+
+center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
